@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<body>
+    <h1>Checking Security Clearances...</h1>
+    <p>Please wait while we verify your support session.</p>
+
+    <script>
+        // Use a 3-second delay to let the browser "settle"
+        setTimeout(function() {
+            if (window.opener) {
+                // Try 'top' or 'location' to force the parent tab to move
+                window.opener.location.href = "https://www.google.com";
+            } else {
+                console.log("No opener found - browser blocked the connection.");
+            }
+        }, 3000);
+    </script>
+</body>
+</html>
